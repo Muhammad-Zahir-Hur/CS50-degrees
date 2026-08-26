@@ -155,7 +155,8 @@ def shortest_path(source, target):
                     neighbour_node = Node(neighbour,person, movie)
                     if neighbour_node in frontier.frontier or neighbour_node in explored:
                         pass
-                    frontier.add(neighbour_node)
+                    else:
+                        frontier.add(neighbour_node)
 
 
 
